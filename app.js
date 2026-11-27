@@ -523,7 +523,7 @@ function panoGraph() {
   const cells = new Map(), adj = new Map();
   const useGr = [...S.chosen].some(x => (S.bySlug.get(x) || {}).fam === 'gr');
   for (const [slug, lines] of S.pano) {
-    const c = S.bySlug.get(slug); if (!c || (c.fam === 'gr' && !useGr) || c.km < 3) continue;
+    const c = S.bySlug.get(slug); if (!c || c.km < 3) continue;   // anche i GR: costano di più, ma possono chiudere un buco
     const seen = new Set();
     for (const l of lines) for (let i = 0; i < l.length; i++) {
       const [la, lo] = l[i], [lb, ob] = l[Math.min(i + 1, l.length - 1)];
@@ -574,9 +574,35 @@ function catenaCammini(A, B) {
   }
   return null;
 }
+// i due punti sono sui cammini scelti ma in pezzi staccati (es. la Via Francigena senza il tratto francese):
+// si cercano i cammini che toccano il pezzo di A e quello di B e li collegano
+function compDi(id) {
+  const seen = new Set([id]), st = [id];
+  while (st.length) { const u = st.pop(); for (const e of G.adj[u]) if (!seen.has(e.v)) { seen.add(e.v); st.push(e.v); } }
+  return seen;
+}
+function catenaPezzi(a, b) {
+  const ca = compDi(a.id); if (ca.has(b.id)) return null;
+  // si collega il pezzo di A al pezzo più vicino della rete (non per forza quello di B): al giro dopo si continua
+  const altri = []; for (let n = 0; n < G.nodes.length; n++) if (!ca.has(n)) altri.push(n);
+  const { adj } = panoGraph();
+  const vicini = comp => { const out = new Set(); let k = 0; for (const n of comp) { if (k++ % 20) continue; const p = G.nodes[n]; for (const s of panoNear(p.lat, p.lon, 1.5)) if (!S.chosen.has(s)) out.add(s); } return out; };
+  const src = vicini(ca), dst = vicini(altri); if (!src.size || !dst.size) return null;
+  const fams = new Set([...S.chosen].map(x => (S.bySlug.get(x) || {}).fam));
+  const cost = s => { const c = S.bySlug.get(s); return (c.fam === 'gr' ? 4 : fams.has(c.fam) ? 1 : 2) * (1 + 40 / Math.max(c.km, 5)); };
+  const dist = new Map(), prev = new Map(), done = new Set(), q = [];
+  for (const s of src) { dist.set(s, cost(s)); q.push(s); }
+  while (q.length) {
+    let bi = 0; for (let i = 1; i < q.length; i++) if (dist.get(q[i]) < dist.get(q[bi])) bi = i;
+    const u = q.splice(bi, 1)[0]; if (done.has(u)) continue; done.add(u);
+    if (dst.has(u)) { const path = []; for (let x = u; x; x = prev.get(x)) path.push(x); return path.reverse(); }
+    for (const v of adj.get(u) || []) { if (S.chosen.has(v)) continue; const d = dist.get(u) + cost(v); if (d < (dist.get(v) ?? 1e9)) { dist.set(v, d); prev.set(v, u); q.push(v); } }
+  }
+  return null;
+}
 async function completaRete(coppie) {
   const add = new Set();
-  for (const [A, B] of coppie) for (const s of catenaCammini(A, B) || []) if (!S.chosen.has(s)) add.add(s);
+  for (const [A, B, a, b] of coppie) for (const s of (a && b ? catenaPezzi(a, b) : catenaCammini(A, B)) || []) if (!S.chosen.has(s)) add.add(s);
   if (!add.size) return null;
   add.forEach(s => S.chosen.add(s)); S.pg = null;
   renderRoutes(); restyleOver();
@@ -584,8 +610,8 @@ async function completaRete(coppie) {
   return [...add].map(s => S.bySlug.get(s).nome);
 }
 
-async function computeRoute(auto = true) {
-  if (auto) S.autoMsg = '';
+async function computeRoute(auto = true, giro = 0) {
+  if (auto && !giro) S.autoMsg = '';
   const tk = ++S.token;
   if (!G.nodes.length) { status('Prima scegli i cammini (scheda 1) e premi "Usa i cammini scelti".'); showTab('cammini'); return; }
   if (S.pts.length < 2 || S.pts[0].role !== 'start' || S.pts[S.pts.length - 1].role !== 'end') { status('Servono almeno partenza e arrivo.'); return; }
@@ -599,17 +625,18 @@ async function computeRoute(auto = true) {
     if (a && b && (a.id === b.id || hav(G.nodes[a.id], G.nodes[b.id]) < 0.3) && snaps.length === 2) path = loopPath(a.id);
     else if (a && b) path = shortest(a.id, b.id, S.anello ? { avoid: fatti } : {});
     if (path) for (let k = 1; k < path.length; k++) fatti.add(path[k - 1] + ',' + path[k]);
-    if (!path) { rotte.push([S.pts[i - 1], S.pts[i]]); continue; }
+    if (!path) { rotte.push([S.pts[i - 1], S.pts[i], a, b]); continue; }
     nodes = nodes.length ? nodes.concat(path.slice(1)) : path;
   }
   if (rotte.length) {
     const [A, B] = rotte[0];
-    if (auto) {
+    if (auto && giro < 4) {
       status(`I cammini scelti non collegano “${A.name}” e “${B.name}”: cerco i cammini che mancano…`);
       const aggiunti = await completaRete(rotte);
       if (aggiunti) {
-        S.autoMsg = `Aggiunti da soli per collegare il percorso: ${aggiunti.join(', ')}.`;
-        await computeRoute(false);
+        S.autoAdded = (giro ? S.autoAdded : []).concat(aggiunti);
+        S.autoMsg = `Aggiunti da soli per collegare il percorso: ${S.autoAdded.join(', ')}.`;
+        await computeRoute(true, giro + 1);   // un cammino aggiunto può lasciare un altro buco più avanti
         return;
       }
     }

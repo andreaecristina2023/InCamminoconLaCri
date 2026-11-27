@@ -78,6 +78,43 @@ def hav(a, b):
     return 12742 * math.asin(min(1.0, math.sqrt(h)))
 
 
+TOL_FILE = 0.00005   # semplificazione dei file dei singoli cammini (~5 m: invisibile sulla mappa)
+
+
+def _vk(c):
+    return (round(c[0] * 1e5) + 2000000) * 10000000 + round(c[1] * 1e5)
+
+
+def punti_fissi(feats):
+    """Vertici che non si possono togliere: estremità delle linee e punti in comune fra più linee
+    (incroci e innesti fra cammini: senza di loro la rete del sito si spezzerebbe)."""
+    seen, fixed = set(), set()
+    for f in feats:
+        for l in f["geometry"]["coordinates"]:
+            if len(l) < 2:
+                continue
+            fixed.add(_vk(l[0])); fixed.add(_vk(l[-1]))
+            for c in l:
+                k = _vk(c)
+                if k in seen:
+                    fixed.add(k)
+                else:
+                    seen.add(k)
+    return fixed
+
+
+def semplifica_linea(l, fixed, tol=TOL_FILE):
+    """RDP a pezzi, fra un punto fisso e il successivo: gli incroci restano dove sono."""
+    if len(l) < 3:
+        return l
+    out, a = [l[0]], 0
+    for i in range(1, len(l)):
+        if i == len(l) - 1 or _vk(l[i]) in fixed:
+            out += rdp(l[a:i + 1], tol)[1:]
+            a = i
+    return out
+
+
 def rdp(pts, tol):
     if len(pts) < 3:
         return pts
@@ -260,6 +297,8 @@ def main():
                 break
 
     os.makedirs(OUT_DIR, exist_ok=True)
+    fixed = punti_fissi(feats)
+    print(f"Punti fissi (estremità e incroci) da non semplificare: {len(fixed)}", flush=True)
     cat, pano, used = [], [], set()
     for key, fl in by.items():
         if key.startswith("composto:"):
@@ -292,8 +331,12 @@ def main():
         paesi = sorted(set().union(*[f["_paesi"] for f in fl]))
         for f in fl:
             f.pop("_paesi", None)
+        light = [{**f, "geometry": {"type": "MultiLineString",
+                                    "coordinates": [semplifica_linea(l, fixed) for l in f["geometry"]["coordinates"]]}}
+                 for f in fl]
         write_if_changed(os.path.join(OUT_DIR, sl + ".json"),
-                         {"type": "FeatureCollection", "attribution": "© contributori di OpenStreetMap (ODbL)", "features": fl})
+                         {"type": "FeatureCollection", "attribution": "© contributori di OpenStreetMap (ODbL)",
+                          "semplificato_m": 5, "features": light})
         approx = [f["properties"].get("from", "") + " - " + f["properties"].get("to", "") for f in fl
                   if f["properties"].get("manuale") and "BRouter" in f["properties"].get("origine", "")
                   and not f["properties"].get("auto")]
