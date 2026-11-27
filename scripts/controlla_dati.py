@@ -64,7 +64,8 @@ for n in subprocess.run(["git", "ls-tree", "--name-only", "HEAD", "data/alloggi/
         problems.append(f"{n} non leggibile ({e})")
         continue
     if n.endswith("_celle.json"):
-        lost_cells = set(old) - set(new)
+        # i riquadri vuoti possono sparire (si riscaricano: venivano dal server con la sola Svizzera)
+        lost_cells = {k for k in set(old) - set(new) if old[k].get("p") or old[k].get("l")}
         if lost_cells:
             problems.append(f"{n}: persi {len(lost_cells)} riquadri")
     else:
