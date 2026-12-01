@@ -117,8 +117,8 @@
    "key": "trekking",
    "label": "Trekking a lunga percorrenza",
    "file": "trekking.geojson",
-   "count": 1072,
-   "mb": 50.89,
+   "count": 1073,
+   "mb": 51.07,
    "updated": "2026-12-01"
   },
   {
@@ -141,17 +141,17 @@
    "key": "gr-portogallo",
    "label": "GR e sentieri europei - Portogallo",
    "file": "gr-portogallo.geojson",
-   "count": 11,
-   "mb": 0.3,
-   "updated": "2026-10-18"
+   "count": 12,
+   "mb": 0.39,
+   "updated": "2026-12-01"
   },
   {
    "key": "gr-francia",
    "label": "GR e sentieri europei - Francia",
    "file": "gr-francia.geojson",
-   "count": 251,
-   "mb": 20.02,
-   "updated": "2026-10-18"
+   "count": 252,
+   "mb": 20.18,
+   "updated": "2026-12-01"
   },
   {
    "key": "gr-italia",
@@ -189,8 +189,8 @@
    "key": "gr-germania",
    "label": "GR e sentieri europei - Germania",
    "file": "gr-germania.geojson",
-   "count": 280,
-   "mb": 10.95,
+   "count": 281,
+   "mb": 10.96,
    "updated": "2026-12-01"
   },
   {
@@ -213,8 +213,8 @@
    "key": "gr-paesibassi",
    "label": "GR e sentieri europei - Paesi Bassi",
    "file": "gr-paesibassi.geojson",
-   "count": 456,
-   "mb": 6.69,
+   "count": 455,
+   "mb": 6.68,
    "updated": "2026-12-01"
   },
   {
