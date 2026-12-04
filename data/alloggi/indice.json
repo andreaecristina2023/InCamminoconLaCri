@@ -14,18 +14,18 @@
    "key": "spagna",
    "label": "Spagna",
    "file": "spagna.json",
-   "luoghi": 13155,
-   "con_alloggio": 1304,
-   "alloggi": 6455,
+   "luoghi": 13291,
+   "con_alloggio": 1355,
+   "alloggi": 6702,
    "tipi": {
-    "H": 2847,
-    "O": 616,
-    "B": 1781,
-    "C": 172,
-    "P": 970,
-    "R": 69
+    "H": 2941,
+    "O": 631,
+    "B": 1821,
+    "C": 183,
+    "P": 1055,
+    "R": 71
    },
-   "mb": 2.71
+   "mb": 2.78
   },
   {
    "key": "portogallo",
@@ -175,18 +175,18 @@
    "key": "trekking",
    "label": "Trekking a lunga percorrenza",
    "file": "trekking.json",
-   "luoghi": 3333,
-   "con_alloggio": 332,
-   "alloggi": 1287,
+   "luoghi": 3366,
+   "con_alloggio": 346,
+   "alloggi": 1337,
    "tipi": {
-    "H": 446,
-    "B": 557,
-    "O": 132,
-    "C": 89,
-    "P": 42,
-    "R": 21
+    "H": 470,
+    "B": 567,
+    "O": 133,
+    "C": 94,
+    "P": 46,
+    "R": 27
    },
-   "mb": 0.6
+   "mb": 0.61
   },
   {
    "key": "europa",
@@ -206,18 +206,18 @@
    "key": "gr-spagna",
    "label": "GR e sentieri europei - Spagna",
    "file": "gr-spagna.json",
-   "luoghi": 2596,
-   "con_alloggio": 438,
-   "alloggi": 1851,
+   "luoghi": 2937,
+   "con_alloggio": 536,
+   "alloggi": 2709,
    "tipi": {
-    "H": 900,
-    "B": 513,
-    "O": 144,
-    "C": 106,
-    "P": 153,
-    "R": 35
+    "H": 1157,
+    "B": 978,
+    "O": 174,
+    "C": 158,
+    "P": 184,
+    "R": 58
    },
-   "mb": 0.61
+   "mb": 0.75
   },
   {
    "key": "gr-portogallo",
@@ -240,16 +240,16 @@
    "key": "gr-francia",
    "label": "GR e sentieri europei - Francia",
    "file": "gr-francia.json",
-   "luoghi": 19,
-   "con_alloggio": 8,
-   "alloggi": 30,
+   "luoghi": 31,
+   "con_alloggio": 12,
+   "alloggi": 41,
    "tipi": {
-    "P": 9,
-    "B": 7,
-    "H": 3,
-    "C": 3,
-    "R": 7,
-    "O": 1
+    "P": 12,
+    "B": 8,
+    "H": 4,
+    "C": 5,
+    "R": 10,
+    "O": 2
    },
    "mb": 0.01
   },
@@ -346,6 +346,6 @@
  ],
  "riquadri": {
   "totali": 4064,
-  "scaricati": 639
+  "scaricati": 665
  }
 }
