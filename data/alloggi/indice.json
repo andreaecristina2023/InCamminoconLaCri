@@ -31,18 +31,18 @@
    "key": "portogallo",
    "label": "Portogallo",
    "file": "portogallo.json",
-   "luoghi": 2533,
-   "con_alloggio": 258,
-   "alloggi": 1609,
+   "luoghi": 2754,
+   "con_alloggio": 275,
+   "alloggi": 1664,
    "tipi": {
-    "P": 157,
-    "H": 614,
-    "B": 591,
-    "O": 224,
-    "C": 22,
+    "P": 162,
+    "H": 645,
+    "B": 600,
+    "O": 232,
+    "C": 24,
     "R": 1
    },
-   "mb": 0.56
+   "mb": 0.59
   },
   {
    "key": "francia",
@@ -175,18 +175,18 @@
    "key": "trekking",
    "label": "Trekking a lunga percorrenza",
    "file": "trekking.json",
-   "luoghi": 2114,
-   "con_alloggio": 167,
-   "alloggi": 490,
+   "luoghi": 2562,
+   "con_alloggio": 192,
+   "alloggi": 531,
    "tipi": {
-    "H": 179,
-    "B": 180,
-    "O": 45,
-    "C": 35,
-    "P": 39,
+    "H": 197,
+    "B": 195,
+    "O": 46,
+    "C": 41,
+    "P": 40,
     "R": 12
    },
-   "mb": 0.34
+   "mb": 0.4
   },
   {
    "key": "europa",
@@ -206,15 +206,15 @@
    "key": "gr-spagna",
    "label": "GR e sentieri europei - Spagna",
    "file": "gr-spagna.json",
-   "luoghi": 2023,
-   "con_alloggio": 263,
-   "alloggi": 1315,
+   "luoghi": 2034,
+   "con_alloggio": 267,
+   "alloggi": 1327,
    "tipi": {
-    "H": 655,
-    "B": 344,
+    "H": 659,
+    "B": 351,
     "O": 108,
     "C": 73,
-    "P": 120,
+    "P": 121,
     "R": 15
    },
    "mb": 0.46
@@ -223,18 +223,18 @@
    "key": "gr-portogallo",
    "label": "GR e sentieri europei - Portogallo",
    "file": "gr-portogallo.json",
-   "luoghi": 189,
-   "con_alloggio": 28,
-   "alloggi": 61,
+   "luoghi": 232,
+   "con_alloggio": 31,
+   "alloggi": 64,
    "tipi": {
     "O": 2,
-    "B": 25,
+    "B": 26,
     "P": 2,
-    "C": 4,
+    "C": 6,
     "H": 26,
     "R": 2
    },
-   "mb": 0.03
+   "mb": 0.04
   },
   {
    "key": "gr-francia",
@@ -346,6 +346,6 @@
  ],
  "riquadri": {
   "totali": 4064,
-  "scaricati": 431
+  "scaricati": 459
  }
 }
