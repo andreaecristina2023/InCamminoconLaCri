@@ -14,18 +14,18 @@
    "key": "spagna",
    "label": "Spagna",
    "file": "spagna.json",
-   "luoghi": 13291,
-   "con_alloggio": 1355,
-   "alloggi": 6702,
+   "luoghi": 13653,
+   "con_alloggio": 1450,
+   "alloggi": 7065,
    "tipi": {
-    "H": 2941,
-    "O": 631,
-    "B": 1821,
-    "C": 183,
-    "P": 1055,
-    "R": 71
+    "H": 3073,
+    "O": 691,
+    "B": 1920,
+    "C": 187,
+    "P": 1120,
+    "R": 74
    },
-   "mb": 2.78
+   "mb": 2.89
   },
   {
    "key": "portogallo",
@@ -48,18 +48,18 @@
    "key": "francia",
    "label": "Francia",
    "file": "francia.json",
-   "luoghi": 75,
-   "con_alloggio": 21,
-   "alloggi": 70,
+   "luoghi": 251,
+   "con_alloggio": 47,
+   "alloggi": 146,
    "tipi": {
-    "P": 19,
-    "B": 18,
-    "H": 9,
-    "C": 11,
-    "R": 12,
-    "O": 1
+    "P": 42,
+    "B": 27,
+    "H": 24,
+    "C": 16,
+    "R": 13,
+    "O": 24
    },
-   "mb": 0.02
+   "mb": 0.06
   },
   {
    "key": "italia",
@@ -175,18 +175,18 @@
    "key": "trekking",
    "label": "Trekking a lunga percorrenza",
    "file": "trekking.json",
-   "luoghi": 3366,
-   "con_alloggio": 346,
-   "alloggi": 1337,
+   "luoghi": 3396,
+   "con_alloggio": 353,
+   "alloggi": 1389,
    "tipi": {
-    "H": 470,
-    "B": 567,
-    "O": 133,
+    "H": 479,
+    "B": 589,
+    "O": 141,
     "C": 94,
-    "P": 46,
-    "R": 27
+    "P": 51,
+    "R": 35
    },
-   "mb": 0.61
+   "mb": 0.62
   },
   {
    "key": "europa",
@@ -206,18 +206,18 @@
    "key": "gr-spagna",
    "label": "GR e sentieri europei - Spagna",
    "file": "gr-spagna.json",
-   "luoghi": 2937,
-   "con_alloggio": 536,
-   "alloggi": 2709,
+   "luoghi": 3711,
+   "con_alloggio": 681,
+   "alloggi": 3089,
    "tipi": {
-    "H": 1157,
-    "B": 978,
-    "O": 174,
-    "C": 158,
-    "P": 184,
-    "R": 58
+    "H": 1268,
+    "B": 1132,
+    "O": 206,
+    "C": 166,
+    "P": 215,
+    "R": 102
    },
-   "mb": 0.75
+   "mb": 0.91
   },
   {
    "key": "gr-portogallo",
@@ -240,18 +240,18 @@
    "key": "gr-francia",
    "label": "GR e sentieri europei - Francia",
    "file": "gr-francia.json",
-   "luoghi": 31,
-   "con_alloggio": 12,
-   "alloggi": 41,
+   "luoghi": 143,
+   "con_alloggio": 33,
+   "alloggi": 149,
    "tipi": {
-    "P": 12,
-    "B": 8,
-    "H": 4,
-    "C": 5,
-    "R": 10,
-    "O": 2
+    "P": 31,
+    "B": 53,
+    "H": 17,
+    "C": 12,
+    "R": 20,
+    "O": 16
    },
-   "mb": 0.01
+   "mb": 0.04
   },
   {
    "key": "gr-italia",
@@ -346,6 +346,6 @@
  ],
  "riquadri": {
   "totali": 4064,
-  "scaricati": 665
+  "scaricati": 689
  }
 }
