@@ -14,18 +14,18 @@
    "key": "spagna",
    "label": "Spagna",
    "file": "spagna.json",
-   "luoghi": 15012,
-   "con_alloggio": 1758,
-   "alloggi": 8445,
+   "luoghi": 16289,
+   "con_alloggio": 1871,
+   "alloggi": 8878,
    "tipi": {
-    "H": 3691,
-    "O": 836,
-    "B": 2344,
-    "C": 260,
-    "P": 1237,
-    "R": 77
+    "H": 3901,
+    "O": 865,
+    "B": 2434,
+    "C": 307,
+    "P": 1293,
+    "R": 78
    },
-   "mb": 3.26
+   "mb": 3.49
   },
   {
    "key": "portogallo",
@@ -48,18 +48,18 @@
    "key": "francia",
    "label": "Francia",
    "file": "francia.json",
-   "luoghi": 330,
-   "con_alloggio": 61,
-   "alloggi": 203,
+   "luoghi": 599,
+   "con_alloggio": 122,
+   "alloggi": 547,
    "tipi": {
-    "P": 45,
-    "B": 49,
-    "H": 50,
-    "C": 19,
-    "R": 14,
-    "O": 26
+    "P": 66,
+    "B": 126,
+    "H": 240,
+    "C": 65,
+    "R": 15,
+    "O": 35
    },
-   "mb": 0.08
+   "mb": 0.16
   },
   {
    "key": "italia",
@@ -175,16 +175,16 @@
    "key": "trekking",
    "label": "Trekking a lunga percorrenza",
    "file": "trekking.json",
-   "luoghi": 3416,
-   "con_alloggio": 361,
-   "alloggi": 1449,
+   "luoghi": 3430,
+   "con_alloggio": 365,
+   "alloggi": 1457,
    "tipi": {
-    "H": 504,
-    "B": 608,
-    "O": 149,
+    "H": 507,
+    "B": 610,
+    "O": 151,
     "C": 98,
     "P": 53,
-    "R": 37
+    "R": 38
    },
    "mb": 0.63
   },
@@ -206,18 +206,18 @@
    "key": "gr-spagna",
    "label": "GR e sentieri europei - Spagna",
    "file": "gr-spagna.json",
-   "luoghi": 5348,
-   "con_alloggio": 893,
-   "alloggi": 4006,
+   "luoghi": 6011,
+   "con_alloggio": 921,
+   "alloggi": 4068,
    "tipi": {
-    "H": 1674,
-    "B": 1426,
-    "O": 308,
-    "C": 200,
-    "P": 272,
+    "H": 1713,
+    "B": 1437,
+    "O": 313,
+    "C": 202,
+    "P": 277,
     "R": 126
    },
-   "mb": 1.25
+   "mb": 1.35
   },
   {
    "key": "gr-portogallo",
@@ -240,18 +240,18 @@
    "key": "gr-francia",
    "label": "GR e sentieri europei - Francia",
    "file": "gr-francia.json",
-   "luoghi": 209,
-   "con_alloggio": 52,
-   "alloggi": 211,
+   "luoghi": 389,
+   "con_alloggio": 108,
+   "alloggi": 513,
    "tipi": {
-    "P": 33,
-    "B": 78,
-    "H": 42,
-    "C": 21,
-    "R": 20,
-    "O": 17
+    "P": 56,
+    "B": 124,
+    "H": 206,
+    "C": 58,
+    "R": 46,
+    "O": 23
    },
-   "mb": 0.06
+   "mb": 0.12
   },
   {
    "key": "gr-italia",
@@ -346,6 +346,6 @@
  ],
  "riquadri": {
   "totali": 4064,
-  "scaricati": 714
+  "scaricati": 741
  }
 }
