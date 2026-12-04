@@ -14,18 +14,18 @@
    "key": "spagna",
    "label": "Spagna",
    "file": "spagna.json",
-   "luoghi": 13653,
-   "con_alloggio": 1450,
-   "alloggi": 7065,
+   "luoghi": 15012,
+   "con_alloggio": 1758,
+   "alloggi": 8445,
    "tipi": {
-    "H": 3073,
-    "O": 691,
-    "B": 1920,
-    "C": 187,
-    "P": 1120,
-    "R": 74
+    "H": 3691,
+    "O": 836,
+    "B": 2344,
+    "C": 260,
+    "P": 1237,
+    "R": 77
    },
-   "mb": 2.89
+   "mb": 3.26
   },
   {
    "key": "portogallo",
@@ -48,18 +48,18 @@
    "key": "francia",
    "label": "Francia",
    "file": "francia.json",
-   "luoghi": 251,
-   "con_alloggio": 47,
-   "alloggi": 146,
+   "luoghi": 330,
+   "con_alloggio": 61,
+   "alloggi": 203,
    "tipi": {
-    "P": 42,
-    "B": 27,
-    "H": 24,
-    "C": 16,
-    "R": 13,
-    "O": 24
+    "P": 45,
+    "B": 49,
+    "H": 50,
+    "C": 19,
+    "R": 14,
+    "O": 26
    },
-   "mb": 0.06
+   "mb": 0.08
   },
   {
    "key": "italia",
@@ -175,18 +175,18 @@
    "key": "trekking",
    "label": "Trekking a lunga percorrenza",
    "file": "trekking.json",
-   "luoghi": 3396,
-   "con_alloggio": 353,
-   "alloggi": 1389,
+   "luoghi": 3416,
+   "con_alloggio": 361,
+   "alloggi": 1449,
    "tipi": {
-    "H": 479,
-    "B": 589,
-    "O": 141,
-    "C": 94,
-    "P": 51,
-    "R": 35
+    "H": 504,
+    "B": 608,
+    "O": 149,
+    "C": 98,
+    "P": 53,
+    "R": 37
    },
-   "mb": 0.62
+   "mb": 0.63
   },
   {
    "key": "europa",
@@ -206,18 +206,18 @@
    "key": "gr-spagna",
    "label": "GR e sentieri europei - Spagna",
    "file": "gr-spagna.json",
-   "luoghi": 3711,
-   "con_alloggio": 681,
-   "alloggi": 3089,
+   "luoghi": 5348,
+   "con_alloggio": 893,
+   "alloggi": 4006,
    "tipi": {
-    "H": 1268,
-    "B": 1132,
-    "O": 206,
-    "C": 166,
-    "P": 215,
-    "R": 102
+    "H": 1674,
+    "B": 1426,
+    "O": 308,
+    "C": 200,
+    "P": 272,
+    "R": 126
    },
-   "mb": 0.91
+   "mb": 1.25
   },
   {
    "key": "gr-portogallo",
@@ -240,18 +240,18 @@
    "key": "gr-francia",
    "label": "GR e sentieri europei - Francia",
    "file": "gr-francia.json",
-   "luoghi": 143,
-   "con_alloggio": 33,
-   "alloggi": 149,
+   "luoghi": 209,
+   "con_alloggio": 52,
+   "alloggi": 211,
    "tipi": {
-    "P": 31,
-    "B": 53,
-    "H": 17,
-    "C": 12,
+    "P": 33,
+    "B": 78,
+    "H": 42,
+    "C": 21,
     "R": 20,
-    "O": 16
+    "O": 17
    },
-   "mb": 0.04
+   "mb": 0.06
   },
   {
    "key": "gr-italia",
@@ -346,6 +346,6 @@
  ],
  "riquadri": {
   "totali": 4064,
-  "scaricati": 689
+  "scaricati": 714
  }
 }
