@@ -1,5 +1,5 @@
 {
- "generated": "2026-10-15",
+ "generated": "2026-12-04",
  "fonte": "© contributori di OpenStreetMap (ODbL)",
  "tipi": {
   "P": "Accoglienza pellegrini",
@@ -14,35 +14,35 @@
    "key": "spagna",
    "label": "Spagna",
    "file": "spagna.json",
-   "luoghi": 10263,
-   "con_alloggio": 1071,
-   "alloggi": 5500,
+   "luoghi": 12869,
+   "con_alloggio": 1212,
+   "alloggi": 5995,
    "tipi": {
-    "H": 2445,
-    "O": 542,
-    "B": 1541,
-    "C": 141,
-    "P": 773,
+    "H": 2636,
+    "O": 589,
+    "B": 1647,
+    "C": 158,
+    "P": 907,
     "R": 58
    },
-   "mb": 2.19
+   "mb": 2.6
   },
   {
    "key": "portogallo",
    "label": "Portogallo",
    "file": "portogallo.json",
-   "luoghi": 1644,
-   "con_alloggio": 161,
-   "alloggi": 1115,
+   "luoghi": 2418,
+   "con_alloggio": 248,
+   "alloggi": 1501,
    "tipi": {
-    "P": 87,
-    "H": 387,
-    "B": 464,
-    "O": 164,
-    "C": 12,
+    "P": 151,
+    "H": 565,
+    "B": 551,
+    "O": 212,
+    "C": 21,
     "R": 1
    },
-   "mb": 0.37
+   "mb": 0.53
   },
   {
    "key": "francia",
@@ -175,11 +175,18 @@
    "key": "trekking",
    "label": "Trekking a lunga percorrenza",
    "file": "trekking.json",
-   "luoghi": 0,
-   "con_alloggio": 0,
-   "alloggi": 0,
-   "tipi": {},
-   "mb": 0.0
+   "luoghi": 1479,
+   "con_alloggio": 95,
+   "alloggi": 335,
+   "tipi": {
+    "H": 116,
+    "B": 118,
+    "O": 38,
+    "C": 17,
+    "P": 36,
+    "R": 10
+   },
+   "mb": 0.24
   },
   {
    "key": "europa",
@@ -196,9 +203,60 @@
    "mb": 0.02
   },
   {
+   "key": "gr-spagna",
+   "label": "GR e sentieri europei - Spagna",
+   "file": "gr-spagna.json",
+   "luoghi": 1994,
+   "con_alloggio": 250,
+   "alloggi": 1265,
+   "tipi": {
+    "H": 635,
+    "B": 324,
+    "O": 104,
+    "C": 69,
+    "P": 118,
+    "R": 15
+   },
+   "mb": 0.45
+  },
+  {
+   "key": "gr-portogallo",
+   "label": "GR e sentieri europei - Portogallo",
+   "file": "gr-portogallo.json",
+   "luoghi": 95,
+   "con_alloggio": 14,
+   "alloggi": 35,
+   "tipi": {
+    "O": 1,
+    "B": 14,
+    "P": 2,
+    "C": 3,
+    "H": 14,
+    "R": 1
+   },
+   "mb": 0.02
+  },
+  {
    "key": "gr-francia",
    "label": "GR e sentieri europei - Francia",
    "file": "gr-francia.json",
+   "luoghi": 19,
+   "con_alloggio": 8,
+   "alloggi": 30,
+   "tipi": {
+    "P": 9,
+    "B": 7,
+    "H": 3,
+    "C": 3,
+    "R": 7,
+    "O": 1
+   },
+   "mb": 0.01
+  },
+  {
+   "key": "gr-italia",
+   "label": "GR e sentieri europei - Italia",
+   "file": "gr-italia.json",
    "luoghi": 0,
    "con_alloggio": 0,
    "alloggi": 0,
@@ -216,6 +274,36 @@
    "mb": 0.0
   },
   {
+   "key": "gr-inghilterra",
+   "label": "GR e sentieri europei - Regno Unito",
+   "file": "gr-inghilterra.json",
+   "luoghi": 0,
+   "con_alloggio": 0,
+   "alloggi": 0,
+   "tipi": {},
+   "mb": 0.0
+  },
+  {
+   "key": "gr-irlanda",
+   "label": "GR e sentieri europei - Irlanda",
+   "file": "gr-irlanda.json",
+   "luoghi": 0,
+   "con_alloggio": 0,
+   "alloggi": 0,
+   "tipi": {},
+   "mb": 0.0
+  },
+  {
+   "key": "gr-germania",
+   "label": "GR e sentieri europei - Germania",
+   "file": "gr-germania.json",
+   "luoghi": 0,
+   "con_alloggio": 0,
+   "alloggi": 0,
+   "tipi": {},
+   "mb": 0.0
+  },
+  {
    "key": "gr-austria",
    "label": "GR e sentieri europei - Austria",
    "file": "gr-austria.json",
@@ -224,10 +312,40 @@
    "alloggi": 0,
    "tipi": {},
    "mb": 0.0
+  },
+  {
+   "key": "gr-belgio",
+   "label": "GR e sentieri europei - Belgio",
+   "file": "gr-belgio.json",
+   "luoghi": 0,
+   "con_alloggio": 0,
+   "alloggi": 0,
+   "tipi": {},
+   "mb": 0.0
+  },
+  {
+   "key": "gr-paesibassi",
+   "label": "GR e sentieri europei - Paesi Bassi",
+   "file": "gr-paesibassi.json",
+   "luoghi": 0,
+   "con_alloggio": 0,
+   "alloggi": 0,
+   "tipi": {},
+   "mb": 0.0
+  },
+  {
+   "key": "gr-lussemburgo",
+   "label": "GR e sentieri europei - Lussemburgo",
+   "file": "gr-lussemburgo.json",
+   "luoghi": 0,
+   "con_alloggio": 0,
+   "alloggi": 0,
+   "tipi": {},
+   "mb": 0.0
   }
  ],
  "riquadri": {
-  "totali": 2819,
-  "scaricati": 569
+  "totali": 4064,
+  "scaricati": 402
  }
 }
